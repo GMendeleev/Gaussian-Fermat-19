@@ -1,0 +1,17 @@
+def Gaussian19.FieldBridge : Prop :=
+∀ (a b c : Gaussian19.GInt),
+  a ≠ 0 →
+    b ≠ 0 → c ≠ 0 → a ^ 19 + b ^ 19 = c ^ 19 → ∃ V m, 19 < m ∧ m ∈ V ∧ ∀ (v : Nat), v ∈ V → 19 < v → 2 * v - 19 ∈ V
+'Gaussian19.Checks.consecutive' does not depend on any axioms
+'Gaussian19.Checks.matrixEntries' does not depend on any axioms
+'Gaussian19.Checks.rightInverse' does not depend on any axioms
+'Gaussian19.closed_form' depends on axioms: [propext, Quot.sound]
+'Gaussian19.no_iteration' depends on axioms: [propext, Quot.sound]
+'Gaussian19.family_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaussian19.paper19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gaussian19.fermat19n (base19 : Gaussian19.Holds 19) (n : Nat) (hn : 0 < n) (a b c : Gaussian19.GInt)
+  (h : a ^ (19 * n) + b ^ (19 * n) = c ^ (19 * n)) : a * b * c = 0
+Gaussian19.paper19 (bridge : Gaussian19.FieldBridge) (n : Nat) (hn : 0 < n) (a b c : Gaussian19.GInt)
+  (h : a ^ (19 * n) + b ^ (19 * n) = c ^ (19 * n)) : a * b * c = 0
+'Gaussian19.bridge_iff_base' depends on axioms: [propext, Quot.sound]
+Gaussian19.bridge_iff_base : Gaussian19.FieldBridge ↔ Gaussian19.Holds 19
