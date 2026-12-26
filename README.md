@@ -52,4 +52,4 @@ The most useful checks are the Artin map compatibility in Section 3 and the pres
 
 To report a possible gap, open a GitHub issue with the release tag or commit, section, disputed inference and your reasoning. A suggested fix is welcome. For a revision, submit a pull request against the [Typst source](Gaussian19Reviewed.typ), Lean file or verification scripts.
 
-This project was developed with assistance from ChatGPT. The draft makes no claim of priority.
+This project was developed mostly by ChatGPT. The draft makes no claim of priority.
